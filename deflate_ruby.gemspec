@@ -3,14 +3,14 @@
 require_relative "lib/deflate_ruby/version"
 
 Gem::Specification.new do |spec|
-  spec.name = "deflate_ruby"
+  spec.name = "deflate-ruby"
   spec.version = DeflateRuby::VERSION
   spec.authors = ["John Greninger"]
   spec.email = ["jgreninger@hotmail.com"]
 
   spec.summary = "Ruby bindings for libdeflate - fast DEFLATE, gzip, and zlib compression"
   spec.description = "DeflateRuby provides Ruby bindings for libdeflate, a heavily optimized library for DEFLATE, gzip, and zlib compression and decompression. Significantly faster than Ruby's built-in Zlib module."
-  spec.homepage = "https://github.com/jgreninger/deflate_ruby"
+  spec.homepage = "https://github.com/jgreninger/deflate-ruby"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.2.0"
 
